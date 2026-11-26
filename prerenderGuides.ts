@@ -19,11 +19,11 @@ type Guide = {
 }
 
 function lostHtml() {
-  return `<section class="section"><div class="wrap screen empty-state"><h1 class="serif-title">Lost</h1><p class="mono-stat">page not found</p><p>That URL is not part of this quiz, so head home or start the test.</p><p><a href="/">Home</a> · <a href="/quiz">Take the quiz</a></p></div></section>`
+  return `<section class="section"><div class="wrap screen empty-state"><h1 class="serif-title">Lost</h1><p class="mono-stat">page not found</p><p>That URL is not part of this quiz, so head home or start the test.</p><p><a href="/">Home</a> · <a href="/quiz/">Take the quiz</a></p></div></section>`
 }
 
 function workspaceHtml(title: string, lede: string) {
-  return `<section class="section"><div class="wrap screen"><h1 class="serif-title">${escapeHtml(title)}</h1><p class="lede">${escapeHtml(lede)}</p><p><a href="/quiz">Begin the quiz</a></p></div></section>`
+  return `<section class="section"><div class="wrap screen"><h1 class="serif-title">${escapeHtml(title)}</h1><p class="lede">${escapeHtml(lede)}</p><p><a href="/quiz/">Begin the quiz</a></p></div></section>`
 }
 
 function escapeHtml(value: string) {
@@ -159,7 +159,7 @@ function articleHtml(guide: Guide) {
     })
     .join('')
 
-  const cta = '<p><a href="/quiz">Begin the quiz</a></p>'
+  const cta = '<p><a href="/quiz/">Begin the quiz</a></p>'
   return `<article class="section"><div class="wrap prose"><p class="eyebrow">${escapeHtml(guide.eyebrow)}</p><h1 class="serif-title">${escapeHtml(guide.title)}</h1><p class="mono-stat">${escapeHtml(guide.stat)}</p>${lede}${sections}${cta}</div></article>`
 }
 
@@ -185,12 +185,12 @@ function typeCard(type: TypePage) {
     : ''
   const share = populationShare(type.populationPercent)
   const pop = share ? `<span class="type-index__pop">${escapeHtml(share)}</span>` : ''
-  return `<li><a href="/types/${type.code.toLowerCase()}">${img}<strong>${escapeHtml(type.code)}</strong><span>${escapeHtml(type.title)}</span>${pop}</a></li>`
+  return `<li><a href="/types/${type.code.toLowerCase()}/">${img}<strong>${escapeHtml(type.code)}</strong><span>${escapeHtml(type.title)}</span>${pop}</a></li>`
 }
 
 function typesIndexHtml(types: TypePage[], populationNote: string) {
   const note = populationNote ? `<p class="note">${escapeHtml(populationNote)}</p>` : ''
-  return `<article class="section"><div class="wrap prose"><p class="eyebrow">sprouts</p><h1 class="serif-title">Sixteen sprouts</h1><p class="lede">Each sprout represents a leading function and the function that supports it—a little character you can meet before you take the quiz, or return to afterwards. Each character is built around the particular way those functions orient the psyche.</p><ul class="type-index">${types.map(typeCard).join('')}</ul>${note}<p><a href="/quiz">Begin the quiz</a></p></div></article>`
+  return `<article class="section"><div class="wrap prose"><p class="eyebrow">sprouts</p><h1 class="serif-title">Sixteen sprouts</h1><p class="lede">Each sprout represents a leading function and the function that supports it—a little character you can meet before you take the quiz, or return to afterwards. Each character is built around the particular way those functions orient the psyche.</p><ul class="type-index">${types.map(typeCard).join('')}</ul>${note}<p><a href="/quiz/">Begin the quiz</a></p></div></article>`
 }
 
 function typePageHtml(type: TypePage, types: TypePage[], populationNote = '') {
@@ -207,7 +207,7 @@ function typePageHtml(type: TypePage, types: TypePage[], populationNote = '') {
   const share = populationShare(type.populationPercent)
   const statShare = share ? ` · ${escapeHtml(share)}` : ''
   const note = populationNote ? `<p class="note">${escapeHtml(populationNote)}</p>` : ''
-  return `<article class="section type-page"><header class="wrap screen dossier-hero">${img}<p class="eyebrow">sprout</p><h1 class="serif-title">${escapeHtml(type.code)} — ${escapeHtml(type.title)}</h1><p class="mono-stat">${escapeHtml(type.code.toLowerCase())} · ${escapeHtml(type.name.toLowerCase())}${statShare}</p><p class="lede">${escapeHtml(type.summary)}</p><p><a href="/quiz">Begin the quiz</a> · <a href="/types">All sprouts</a></p></header><div class="wrap prose"><h2>Cognitive stack</h2><ul class="archetype-stack">${stack}</ul><p>How a four-letter code becomes this stack, and what each position is for: <a href="/four-letter-code">The four-letter code</a> · <a href="/function-stack">The function stack</a> · <a href="/type-theory">Type theory</a>.</p>${note}</div><div class="wrap prose"><h2>The other sprouts</h2><ul class="type-index">${others}</ul></div></article>`
+  return `<article class="section type-page"><header class="wrap screen dossier-hero">${img}<p class="eyebrow">sprout</p><h1 class="serif-title">${escapeHtml(type.code)} — ${escapeHtml(type.title)}</h1><p class="mono-stat">${escapeHtml(type.code.toLowerCase())} · ${escapeHtml(type.name.toLowerCase())}${statShare}</p><p class="lede">${escapeHtml(type.summary)}</p><p><a href="/quiz/">Begin the quiz</a> · <a href="/types/">All sprouts</a></p></header><div class="wrap prose"><h2>Cognitive stack</h2><ul class="archetype-stack">${stack}</ul><p>How a four-letter code becomes this stack, and what each position is for: <a href="/four-letter-code/">The four-letter code</a> · <a href="/function-stack/">The function stack</a> · <a href="/type-theory/">Type theory</a>.</p>${note}</div><div class="wrap prose"><h2>The other sprouts</h2><ul class="type-index">${others}</ul></div></article>`
 }
 
 type HomeCopy = {
@@ -260,7 +260,7 @@ function homeHtml(home: HomeCopy, guides: Guide[], landing?: Guide) {
   const reading = listed
     .map(
       (guide) =>
-        `<li><a href="/${guide.slug}"><strong>${escapeHtml(guide.title)}</strong></a><p>${escapeHtml(guide.seoDescription)}</p></li>`,
+        `<li><a href="/${guide.slug}/"><strong>${escapeHtml(guide.title)}</strong></a><p>${escapeHtml(guide.seoDescription)}</p></li>`,
     )
     .join('')
   const faqItems = landing
@@ -275,17 +275,17 @@ function homeHtml(home: HomeCopy, guides: Guide[], landing?: Guide) {
   const faq = faqItems
     .map((item) => `<h3>${escapeHtml(item.q)}</h3><p>${escapeHtml(item.a)}</p>`)
     .join('')
-  return `<section class="hero"><div class="wrap screen"><h1 class="serif-title">${escapeHtml(heroTitle)}</h1><p class="mono-stat">${escapeHtml(heroStat)}</p>${lede}<p><a href="/quiz">${escapeHtml(home.beginQuiz)}</a></p></div></section><section class="section"><div class="wrap"><h2>${escapeHtml(home.howHeading)}</h2><ol class="steps">${steps}</ol></div></section><section class="section section--alt"><div class="wrap"><h2>${escapeHtml(home.functionsHeading)}</h2><p class="section__intro">${citeBook(home.functionsIntro)}</p><div class="function-grid">${functions}</div></div></section>${extra ? `<section class="section"><div class="wrap prose">${extra}</div></section>` : ''}<section class="section"><div class="wrap"><h2>Further reading</h2><ul class="guide-index">${reading}</ul></div></section><section class="section"><div class="wrap narrow"><h2>${escapeHtml(home.faqHeading)}</h2>${faq}<p>${escapeHtml(home.ctaHeading)}</p><p><a href="/quiz">${escapeHtml(home.beginQuiz)}</a></p></div></section>`
+  return `<section class="hero"><div class="wrap screen"><h1 class="serif-title">${escapeHtml(heroTitle)}</h1><p class="mono-stat">${escapeHtml(heroStat)}</p>${lede}<p><a href="/quiz/">${escapeHtml(home.beginQuiz)}</a></p></div></section><section class="section"><div class="wrap"><h2>${escapeHtml(home.howHeading)}</h2><ol class="steps">${steps}</ol></div></section><section class="section section--alt"><div class="wrap"><h2>${escapeHtml(home.functionsHeading)}</h2><p class="section__intro">${citeBook(home.functionsIntro)}</p><div class="function-grid">${functions}</div></div></section>${extra ? `<section class="section"><div class="wrap prose">${extra}</div></section>` : ''}<section class="section"><div class="wrap"><h2>Further reading</h2><ul class="guide-index">${reading}</ul></div></section><section class="section"><div class="wrap narrow"><h2>${escapeHtml(home.faqHeading)}</h2>${faq}<p>${escapeHtml(home.ctaHeading)}</p><p><a href="/quiz/">${escapeHtml(home.beginQuiz)}</a></p></div></section>`
 }
 
 function indexHtml(guides: Guide[]) {
   const items = guides
     .map(
       (guide) =>
-        `<li><a href="/${guide.slug}"><strong>${escapeHtml(guide.title)}</strong></a><p>${escapeHtml(guide.seoDescription)}</p></li>`,
+        `<li><a href="/${guide.slug}/"><strong>${escapeHtml(guide.title)}</strong></a><p>${escapeHtml(guide.seoDescription)}</p></li>`,
     )
     .join('')
-  return `<article class="section"><div class="wrap prose"><p class="eyebrow">guides</p><h1 class="serif-title">Guides</h1><p class="lede">Type theory, the four-letter code, the function stack, and short readings of Jung’s function-attitudes, written so you can take the quiz with a clearer sense of what is being measured.</p><ul>${items}</ul><p><a href="/quiz">Begin the quiz</a></p></div></article>`
+  return `<article class="section"><div class="wrap prose"><p class="eyebrow">guides</p><h1 class="serif-title">Guides</h1><p class="lede">Type theory, the four-letter code, the function stack, and short readings of Jung’s function-attitudes, written so you can take the quiz with a clearer sense of what is being measured.</p><ul>${items}</ul><p><a href="/quiz/">Begin the quiz</a></p></div></article>`
 }
 
 function setRoot(html: string, body: string) {
@@ -441,7 +441,7 @@ export function prerenderGuidesPlugin(): Plugin {
         'legal',
         'Notes on buying | Jung Functions Quiz',
         'What Jungology sells, how unlock keys work, refunds, and that quiz answers stay in your browser.',
-        `<article class="section"><div class="wrap prose"><p class="eyebrow">jungology</p><h1 class="serif-title">Notes on buying</h1><p class="lede">The Jung Functions Quiz, the eight scores, and the choice of lead and support stay free. Jungology App is optional: seven days free, then $10 USD/month, cancel anytime. Your Type in Depth is paused on the public site for now. Existing keys still open the reading in this browser.</p><h2>What you are buying</h2><p>Jungology App is an email account for people, journal hours, and the type you keep. Start the 7-day trial on Stripe first. The account is created from the email you enter there, and the rooms close when the Stripe period ends. Earlier Type in Depth purchases were a one-time Beebe reading of the stack you scored.</p><h2>Keys</h2><p>If you already have a Stripe key, that key still unlocks the reading in this browser.</p><h2>Refunds</h2><p>Jungology App bills monthly after the trial; cancel on Stripe and nothing later is charged. Stripe handles the card; Jungology does not store card numbers.</p><h2>Privacy</h2><p>Quiz answers stay in this browser session. They are not sent to a server. Jungology App is optional: a sign-in link by email can keep type, people, and journal for that address. After a finished quiz, the site may record which type was suggested and which stack you left on the results page, as counts only. Cloudflare and Google Analytics may count page views, not answers.</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><p class="eyebrow">jungology</p><h1 class="serif-title">Notes on buying</h1><p class="lede">The Jung Functions Quiz, the eight scores, and the choice of lead and support stay free. Jungology App is optional: seven days free, then $10 USD/month, cancel anytime. Your Type in Depth is paused on the public site for now. Existing keys still open the reading in this browser.</p><h2>What you are buying</h2><p>Jungology App is an email account for people, journal hours, and the type you keep. Start the 7-day trial on Stripe first. The account is created from the email you enter there, and the rooms close when the Stripe period ends. Earlier Type in Depth purchases were a one-time Beebe reading of the stack you scored.</p><h2>Keys</h2><p>If you already have a Stripe key, that key still unlocks the reading in this browser.</p><h2>Refunds</h2><p>Jungology App bills monthly after the trial; cancel on Stripe and nothing later is charged. Stripe handles the card; Jungology does not store card numbers.</p><h2>Privacy</h2><p>Quiz answers stay in this browser session. They are not sent to a server. Jungology App is optional: a sign-in link by email can keep type, people, and journal for that address. After a finished quiz, the site may record which type was suggested and which stack you left on the results page, as counts only. Cloudflare and Google Analytics may count page views, not answers.</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
       )
 
       const landing = guides.find((guide) => guide.slug === 'jungian-cognitive-functions-test')
@@ -458,42 +458,43 @@ export function prerenderGuidesPlugin(): Plugin {
         'quiz',
         'Jung Functions Quiz | Jungology',
         'Jungology is a free online cognitive functions test. Fifty-two statements. Tap how true each one is. Enable JavaScript to take it in this page.',
-        `<article class="section"><div class="wrap prose"><p class="eyebrow">quiz</p><h1 class="serif-title">Jung Functions Quiz</h1><p class="lede">Jungology is a free online cognitive functions test. Fifty-two statements. Tap how true each one is. Enable JavaScript to take it in this page.</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><p class="eyebrow">quiz</p><h1 class="serif-title">Jung Functions Quiz</h1><p class="lede">Jungology is a free online cognitive functions test. Fifty-two statements. Tap how true each one is. Enable JavaScript to take it in this page.</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
       )
 
       writePage(
         'about',
         pages.about.seoTitle,
         pages.about.seoDescription,
-        `<article class="section"><div class="wrap prose"><p class="eyebrow">method</p><h1 class="serif-title">${escapeHtml(pages.about.title)}</h1><p class="lede">${escapeHtml(pages.about.lede)}</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><p class="eyebrow">method</p><h1 class="serif-title">${escapeHtml(pages.about.title)}</h1><p class="lede">${escapeHtml(pages.about.lede)}</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
       )
 
       writePage(
         'type-in-depth',
         pages.paywall.mapPage.seoLockedTitle,
         pages.paywall.mapPage.seoDescription,
-        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Your Type in Depth</h1><p class="lede">${escapeHtml(pages.paywall.mapPage.seoDescription)}</p><p>This reading is paused on the public site. Take the free quiz for the eight scores.</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Your Type in Depth</h1><p class="lede">${escapeHtml(pages.paywall.mapPage.seoDescription)}</p><p>This reading is paused on the public site. Take the free quiz for the eight scores.</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
+        'noindex,follow',
       )
 
       writePage(
         'results',
         'Your results | Jung Functions Quiz',
         'Finish the quiz to see the eight function-attitudes and the leading function.',
-        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Your results</h1><p class="lede">Finish the quiz to see the eight function-attitudes. Enable JavaScript to read them in this page.</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Your results</h1><p class="lede">Finish the quiz to see the eight function-attitudes. Enable JavaScript to read them in this page.</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
         'noindex,follow',
       )
       writePage(
         'clarify',
         'Follow-up | Jung Functions Quiz',
         'A short follow-up when two function-attitudes score too close.',
-        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Follow-up</h1><p class="lede">Enable JavaScript to finish the close-pair questions.</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Follow-up</h1><p class="lede">Enable JavaScript to finish the close-pair questions.</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
         'noindex,follow',
       )
       writePage(
         'compatibility',
         'Compatibility | Jung Functions Quiz',
         'Compatibility readings are paused.',
-        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Compatibility</h1><p class="lede">This reading is paused for now. If you already unlocked it, enable JavaScript to open it in this browser.</p><p><a href="/quiz">Begin the quiz</a></p></div></article>`,
+        `<article class="section"><div class="wrap prose"><h1 class="serif-title">Compatibility</h1><p class="lede">This reading is paused for now. If you already unlocked it, enable JavaScript to open it in this browser.</p><p><a href="/quiz/">Begin the quiz</a></p></div></article>`,
         'noindex,follow',
       )
       writePage(

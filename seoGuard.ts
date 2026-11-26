@@ -5,6 +5,8 @@ import { canonicalUrl, SITE_ORIGIN } from './src/lib/site.ts'
 const ORIGIN = SITE_ORIGIN
 const PUBLISHED = path.resolve(process.cwd(), 'seo/published-paths.json')
 const REDIRECTS = path.resolve(process.cwd(), 'public/_redirects')
+/** Live URLs that stay up (old keys, bookmarks) but must not be in the sitemap. */
+const LIVE_NOINDEX = new Set(['/type-in-depth'])
 
 export function normalizePath(value: string) {
   const raw = value.trim()
@@ -122,6 +124,21 @@ export function checkSeo(dist = path.resolve(process.cwd(), 'dist')) {
   for (const pagePath of published) {
     const redirect = redirects.get(pagePath)
     if (redirect) continue
+    if (LIVE_NOINDEX.has(pagePath)) {
+      const file = distFileFor(dist, pagePath)
+      if (!fs.existsSync(file)) {
+        errors.push(`${pagePath} must stay prerendered even though it is noindex.`)
+        continue
+      }
+      const html = fs.readFileSync(file, 'utf8')
+      if (!isNoindex(html)) {
+        errors.push(`${pagePath} is paused and must prerender noindex,follow.`)
+      }
+      if (sitemap.includes(pagePath)) {
+        errors.push(`${pagePath} is paused and must stay out of the sitemap.`)
+      }
+      continue
+    }
     if (!sitemap.includes(pagePath)) {
       errors.push(
         `${pagePath} was already published, but it is missing from the sitemap and has no 301 in public/_redirects. Add a redirect before removing it.`,
