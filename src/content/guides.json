@@ -343,8 +343,8 @@
     "seoDescription": "The difference between introverted intuition (Ni) and extraverted intuition (Ne): one inner trajectory vs a field of outer possibilities, and how a quiz can tell them apart.",
     "eyebrow": "Ni · Ne",
     "title": "Ni vs Ne",
-    "stat": "same function, opposite attitude",
-    "lede": "Both attitudes of intuition look ahead of the given facts, which is why they are so often confused, and the difference is not how imaginative you are but where the possibility is seen — as one inner picture, or as a field of outer forks that are not yet real.",
+    "stat": "same function, opposite orientation",
+    "lede": "Introverted Intuition orients itself inwards.\n\nExtraverted Intuition orients itself outwards.",
     "related": [
       "type-theory",
       "jungian-cognitive-functions",
@@ -353,28 +353,47 @@
     ],
     "sections": [
       {
-        "heading": "Where each one looks",
+        "heading": "",
         "paragraphs": [
-          "Introverted intuition is oriented by the inner object. A direction arrives as if you had already seen the end of the story, often before you can show the steps, and further options can feel like noise once that picture has settled. Extraverted intuition is oriented by the object-world. One outer fact suggests several paths that are not yet real, and interest often moves on once a possibility has been realized.",
-          "Ni withdraws from the room to consult an image. Ne stays with the room and scents the next connection in the objects and people themselves. Both can be quiet. Both can talk too much. The test is not volume. It is whether the unused door is inside, or still on the table."
+          "Ni and Ne are similar, they both are Intuition - both attitudes of intuition look beyond the given facts. Yet the real difference is not how imaginative you are, both are imaginative, but where the possibility is seen.",
+          "Introverted Intuition (Ni) draws perceptions inward and distills them into one cohesive inner picture, feeling less like inventing options and more like uncovering the single trajectory behind reality.",
+          "Extraverted Intuition (Ne), by contrast, looks outward at a field of branching forks, treating every detail in the external world as a springboard into multiple new angles and combinations.",
+          "Rather than a difference in creativity, it is a difference in orientation: Ni narrows toward one underlying meaning, while Ne expands across open possibilities.",
+          "Both functions grasp patterns without needing step-by-step proof, but they work in opposite directions—convergent vs. divergent.",
+          "Convergent vs. divergent is the simplest way to describe the mechanics of how Ni and Ne process information—one funnels inward to a single point, while the other branches outward into many.",
+          "The terms originally come from psychology (coined by J.P. Guilford in the 1950s to describe two styles of thinking)"
         ]
       },
       {
-        "heading": "How they show in a day",
+        "heading": "Convergent Thinking: Introverted Intuition (Ni)",
         "paragraphs": [
-          "A day led by Ni often begins with a problem rearranging itself before the kettle has boiled, and it goes poorly when you live only in the destination and then call the world late for not having arrived. A day led by Ne branches, and it goes poorly when every door is kept open so that Tuesday never has to be named.",
-          "People who lead with the other attitude can look like a threat to the one you trust. Ne can feel to Ni like sabotage, a hail of alternatives against a vision that had just become whole. Ni can feel to Ne like a premature close, one fate declared against a field that was still alive."
+          "Convergent intuition takes scattered data points, impressions, and patterns, and strips away everything non-essential until one central thread remains.",
+          "The mental motion: Many clues → one underlying pattern or outcome.",
+          "What it feels like: Watching fog clear to reveal a single path, or realizing how five unrelated events all point to the exact same conclusion.",
+          "Strength: Clarity, foresight, depth, and cutting straight to the essence of a problem.",
+          "Trap: Premature closure—locking onto one interpretation so tightly that alternative explanations get ignored."
+        ]
+      },
+      {
+        "heading": "Divergent Thinking: Extraverted Intuition (Ne)",
+        "paragraphs": [
+          "Divergent intuition takes a single starting point—a word, object, problem, or idea—and multiplies it into many potential directions.",
+          "The mental motion: One starting point → many branches, analogies, and \"what-ifs.\"",
+          "What it feels like: Standing at a crossroads where every sign points to three more signs, each connecting to something else in the room or conversation.",
+          "Strength: Ideation, adaptability, lateral connections, and spotting unconventional openings others miss.",
+          "Trap: Diffusion—generating so many forks that none get followed through to completion."
+        ]
+      },
+      {
+        "heading": "How They Interact",
+        "paragraphs": [
+          "Because they move in opposite directions, Ni and Ne act as natural counterweights:",
+          "Ne opens the map by surfacing possibilities nobody considered yet.",
+          "Ni reads the terrain by filtering those possibilities down to the one that actually holds together."
         ]
       },
       {
         "heading": "What the quiz asks",
-        "paragraphs": [
-          "The Ni items ask whether inner images show the direction before the outer facts are complete, and whether you would rather follow one unfolding vision than keep many outer options in play. The Ne items ask whether you notice what a situation could become, and whether you feel most alive when the field of outer options is still open. Each bank has a reverse item written in the other attitude, so that a person who only likes “being intuitive” does not inflate both bars.",
-          "If Ni and Ne still land together after the first stretch, the follow-up is five forced choices, not another Likert scale. You pick the sentence that is more you, and those votes are folded into the percentages so that one of them can lead."
-        ]
-      },
-      {
-        "heading": "Take the items next",
         "paragraphs": [
           "If you have been typed as an intuitive and still cannot tell whether the future arrives as one trajectory or as a field of forks, the fifty-two statements are built to ask that, and the result will show both scores even if only one of them leads."
         ]
@@ -444,130 +463,127 @@
         "heading": "The functions",
         "paragraphs": [
           "INFJ and INFP share no functions, at all.",
-          ":::stacks\nINFJ · Ni Fe Ti Se\nINFP · Fi Ne Si Te",
-          "**INFJ:** Dominant introverted intuition (Ni). Auxiliary extraverted feeling (Fe). Child introverted thinking (Ti). Inferior extraverted sensing (Se).",
-          "**INFP:** Dominant introverted feeling (Fi). Auxiliary extraverted intuition (Ne). Child introverted sensing (Si). Inferior extraverted thinking (Te).",
-          "They both lead with NF, but INFJ has introverted intuition (Ni) and extraverted feeling (Fe), whereas INFP has introverted feeling (Fi) and extraverted intuition (Ne). That is already a massive personality difference. Someone who feels introvertedly is very different from someone who feels extravertedly, and so on."
+          ":::split INFJ | INFP\nDominant · Introverted Intuition (Ni)\nAuxiliary · Extraverted Feeling (Fe)\nChild · Introverted Thinking (Ti)\nInferior · Extraverted Sensing (Se)\n---\nDominant · Introverted Feeling (Fi)\nAuxiliary · Extraverted Intuition (Ne)\nChild · Introverted Sensing (Si)\nInferior · Extraverted Thinking (Te)",
+          "As you can see, they both lead with NF but INFJ has introverted intuition (Ni) and Extraverted feeling (Fe), whereas INFP has introverted feeling (Fi) and extraverted intuition (Ne).",
+          "This creates a massive personality difference in and of itself. Someone who feels introvertedly is very different to someone who feels extravertedly, and so on."
         ]
       },
       {
-        "heading": "So why are they confused so often?",
+        "heading": "So then why do these two types get confused so often??",
         "paragraphs": [
-          "Because INFJ and INFP are very similar to each other’s shadow.",
-          ":::split INFP conscious | INFP shadow (ENFJ)\nFi · 1st Hero / Heroine\nNe · 2nd Parent\nSi · 3rd Eternal Child\nTe · 4th Inferior\n---\nFe · 5th Opposing\nNi · 6th Critical Parent\nSe · 7th Trickster\nTi · 8th Demon",
-          ":::split INFJ conscious | INFJ shadow (ENFP)\nNi · 1st Hero / Heroine\nFe · 2nd Parent\nTi · 3rd Eternal Child\nSe · 4th Inferior\n---\nNe · 5th Opposing\nFi · 6th Critical Parent\nTe · 7th Trickster\nSi · 8th Demon",
-          "ENFJ is the correct shadow of INFP. Then why don’t we see INFP and ENFJ get confused as much as INFP and INFJ? Because introversion can stay the dominant attitude even in a shadow reading. That would look like **INFJ** for an INFP, not ENFJ.",
-          "Both INFPs and INFJs lead with an introverted function (Fi and Ni), so both appear quiet, reflective, and private. An ENFJ leads with extraverted feeling (Fe), which is noticeably more socially active and outward-focused than a typical INFP.",
-          "The **P vs J illusion** does the rest. Many tests score the J/P letter on neatness or organisation rather than on cognitive functions. An organised INFP often mistypes as an INFJ, while a scattered INFJ often mistypes as an INFP.",
-          "Both types care deeply about people, authenticity, and deeper meaning, which makes surface-level descriptions sound nearly identical.",
-          "Even when tapping into shadow functions, an INFP still retreats inward to process stress, which naturally mirrors INFJ behaviour more than ENFJ behaviour."
+          "Because INFJ and INFP are very similar to each other's shadow self.",
+          ":::split INFP Conscious Stack | INFP Shadow Stack (ENFJ)\n1st / 5th (Opposing) · Fi (Introverted Feeling)\n2nd / 6th (Critical Parent) · Ne (Extraverted Intuition)\n3rd / 7th (Trickster) · Si (Introverted Sensing)\n4th / 8th (Demon) · Te (Extraverted Thinking)\n---\n1st / 5th (Opposing) · Fe (Extraverted Feeling)\n2nd / 6th (Critical Parent) · Ni (Introverted Intuition)\n3rd / 7th (Trickster) · Se (Extraverted Sensing)\n4th / 8th (Demon) · Ti (Introverted Thinking)",
+          ":::split INFJ Conscious Stack | INFJ Shadow Stack (ENFP)\n1st / 5th (Opposing) · Ni (Introverted Intuition)\n2nd / 6th (Critical Parent) · Fe (Extraverted Feeling)\n3rd / 7th (Trickster) · Ti (Introverted Thinking)\n4th / 8th (Demon) · Se (Extraverted Sensing)\n---\n1st / 5th (Opposing) · Ne (Extraverted Intuition)\n2nd / 6th (Critical Parent) · Fi (Introverted Feeling)\n3rd / 7th (Trickster) · Te (Extraverted Thinking)\n4th / 8th (Demon) · Si (Introverted Sensing)",
+          "But ENFJ Is the correct shadow of INFP? Then why don’t we see INFP and ENFJ get confused as much as INFP and INFJ? Yes, but we could maintain Introversion as a dominant function even in shadow state.",
+          "Which would then be INFJ for INFP.",
+          "Both INFPs and INFJs lead with an introverted function (Fi and Ni), so both appear quiet, reflective, and private. An ENFJ leads with Extraverted Feeling (Fe), making them noticeably more socially active and outward-focused than a typical INFP.",
+          "The P vs. J illusion: Many tests score the J/P letter based on neatness or organization rather than cognitive functions. An organized INFP often mistypes as an INFJ, while a scattered INFJ often mistypes as an INFP.",
+          "Overlapping values and empathy: Both types care deeply about people, authenticity, and deeper meaning, which makes surface-level descriptions sound nearly identical.",
+          "Energy direction stays introverted: Even when tapping into shadow functions, an INFP still retreats inward to process stress, which naturally mirrors INFJ behavior more than ENFJ behavior."
         ]
       },
       {
-        "heading": "The P vs J illusion",
+        "heading": "The P vs. J illusion",
         "paragraphs": [
-          "The P vs J illusion happens because popular personality tests treat Judging (J) and Perceiving (P) as habits like neatness or punctuality, whereas in cognitive function theory they actually point to which function you show to the outside world.",
-          "For an introvert, the J/P letter describes the attitude of the **extraverted** function, not the dominant one. That is why an INFJ is technically a **J type**, while its dominant function, introverted intuition (Ni), is actually a perceiving function.",
-          "**INFJ is therefore a dominant perceiving type.** Ni tends to form an inner picture of where things are heading before arriving at a definite conclusion. An INFJ may sense the pattern, direction, or meaning of something before they can fully explain what they think about it.",
-          "**INFP, by contrast, is a dominant judging type.** Its dominant function, introverted feeling (Fi), evaluates experience according to an internal sense of value and authenticity. The INFP may know internally that something feels right or wrong before they have fully worked out the surrounding situation.",
-          "**INFJ:** Ni–Fe–Ti–Se → **dominant Ni (perceiving)**",
-          "**INFP:** Fi–Ne–Si–Te → **dominant Fi (judging)**",
-          ":::split INFP | INFJ\nFi · Structured inner values. Internally decisive and principled, which feels very “J” from the inside.\nNe · Open-ended exploration in the outer world.\n---\nNi · Fluid inner vision. Internally reflective and abstract, which often feels messy or “P-like” on the inside.\nFe · Social harmony and structure in the outer world."
+          "The P vs. J illusion happens because popular personality tests treat Judging (J) and Perceiving (P) as habits like neatness or punctuality, whereas in cognitive function theory they actually point to which function you show to the outside world.",
+          "For an introvert, the J/P letter describes the attitude of the extraverted function, not the dominant one. That is why an INFJ is technically a J type, while its dominant function, introverted intuition (Ni), is actually a perceiving function.",
+          "INFJ is therefore a dominant perceiving type. Ni tends to form an inner picture of where things are heading before arriving at a definite conclusion. An INFJ may sense the pattern, direction, or meaning of something before they can fully explain what they think about it.",
+          "INFP, by contrast, is a dominant judging type. Its dominant function, introverted feeling (Fi), evaluates experience according to an internal sense of value and authenticity. The INFP may know internally that something feels right or wrong before they have fully worked out the surrounding situation.",
+          "INFJ: Ni–Fe–Ti–Se → dominant Ni (perceiving)",
+          "INFP: Fi–Ne–Si–Te → dominant Fi (judging)",
+          ":::split INFP | INFJ\nInner world (1st) · Fi (Structured inner values)\nOuter world (2nd) · Ne (Open-ended exploration)\nWhy it confuses · Internally decisive and principled, which feels very \"J\" from the inside.\n---\nInner world (1st) · Ni (Fluid inner vision)\nOuter world (2nd) · Fe (Social harmony and structure)\nWhy it confuses · Internally reflective and abstract, which often feels messy or \"P-like\" on the inside."
         ]
       },
       {
         "heading": "The functions and how they differ",
         "paragraphs": [
-          "In Beebe’s model, the eight cognitive functions are understood as eight different roles within the personality. The most important distinction between INFJ and INFP is where the **Hero / Heroine** sits.",
-          "For **INFJ**, the Hero / Heroine is **introverted intuition (Ni)**. Ni is concerned with the inner pattern: where things are going, what they mean, and what they may eventually become. It tends to form a picture of the underlying trajectory before everything can be explained or acted upon.",
-          "The **Parent** is **extraverted feeling (Fe)**. Fe brings that inner perception into the shared world. It notices the emotional atmosphere, considers the needs of others, and tries to create a human context in which the vision can be understood or lived.",
-          "The **Eternal Child** is **introverted thinking (Ti)**: the private search for precision, consistency, and the underlying reason something is true.",
-          "The **Inferior** is **extraverted sensation (Se)**: direct contact with the immediate, physical world. This is the present moment, the concrete fact, the body, and the thing that is actually happening now. For an Ni-dominant person, this immediate reality can feel intrusive when the inner picture has not yet been completed.",
-          "For **INFP**, the arrangement is different.",
-          "The Hero / Heroine is **introverted feeling (Fi)**. Fi is the private compass of value: what feels true, meaningful, authentic, or morally right to the individual.",
-          "The **Parent** is **extraverted intuition (Ne)**. Ne opens possibilities around that inner compass. It asks what else could be possible, what another interpretation might be, or which unexplored path might allow the person's values to be expressed.",
-          "The **Eternal Child** is **introverted sensation (Si)**: familiarity, memory, continuity, and the known world that provides a sense of inner stability.",
-          "The **Inferior** is **extraverted thinking (Te)**: external structure, measurable results, efficiency, decisions, and the demand to make something objectively work.",
+          "In Beebe’s model, the eight cognitive functions are understood as eight different roles within the personality. The most important distinction between INFJ and INFP is where the Hero / Heroine sits.",
+          "For INFJ, the Hero / Heroine is introverted intuition (Ni). Ni is concerned with the inner pattern: where things are going, what they mean, and what they may eventually become. It tends to form a picture of the underlying trajectory before everything can be explained or acted upon.",
+          "The Parent is extraverted feeling (Fe). Fe brings that inner perception into the shared world. It notices the emotional atmosphere, considers the needs of others, and tries to create a human context in which the vision can be understood or lived.",
+          "The Eternal Child is introverted thinking (Ti): the private search for precision, consistency, and the underlying reason something is true.",
+          "The Inferior is extraverted sensation (Se): direct contact with the immediate, physical world. This is the present moment, the concrete fact, the body, and the thing that is actually happening now. For an Ni-dominant person, this immediate reality can feel intrusive when the inner picture has not yet been completed.",
+          "For INFP, the arrangement is different.",
+          "The Hero / Heroine is introverted feeling (Fi). Fi is the private compass of value: what feels true, meaningful, authentic, or morally right to the individual.",
+          "The Parent is extraverted intuition (Ne). Ne opens possibilities around that inner compass. It asks what else could be possible, what another interpretation might be, or which unexplored path might allow the person's values to be expressed.",
+          "The Eternal Child is introverted sensation (Si): familiarity, memory, continuity, and the known world that provides a sense of inner stability.",
+          "The Inferior is extraverted thinking (Te): external structure, measurable results, efficiency, decisions, and the demand to make something objectively work.",
           "This produces an important difference.",
-          "**INFJ leads with a perception of where things are going. INFP leads with a judgment about what is true to the self.**",
+          "INFJ leads with a perception of where things are going. INFP leads with a judgment about what is true to the self.",
           "That is why an INFJ can appear quite decisive from the outside while internally still be living inside an unfinished picture. And it is why an INFP can appear open-ended or indecisive while internally holding a remarkably firm sense of what they can and cannot accept.",
-          "The difference is not simply *planned versus spontaneous*. It is **perception first versus evaluation first**."
+          "The difference is not simply planned versus spontaneous. It is perception first versus evaluation first."
         ]
       },
       {
         "heading": "So, now what?",
         "paragraphs": [
-          "Both types can care intensely about meaning. Both can be private. Both can be sensitive to people and experiences. The important question is what happens **first**.",
-          "INFJ tends toward a search for the underlying trajectory: *Where is this going? What does this mean? What is really happening beneath the surface?* Once that perception forms, Fe often turns toward the human world and asks how it can be communicated, shared, or made meaningful among people.",
+          "Both types can care intensely about meaning. Both can be private. Both can be sensitive to people and experiences. The important question is what happens first.",
+          "INFJ tends toward a search for the underlying trajectory: Where is this going? What does this mean? What is really happening beneath the surface? Once that perception forms, Fe often turns toward the human world and asks how it can be communicated, shared, or made meaningful among people.",
           "This can make the INFJ appear socially certain even when the inner perception is still developing. Fe can read a room quickly and respond to it naturally, but that social responsiveness should not be mistaken for the source of the personality's deepest orientation. The Hero remains Ni: the inner picture comes first.",
-          "INFP tends toward a quieter kind of fidelity. Fi continually evaluates experience against an internal sense of value: *Is this true for me? Does this violate something I believe? Does this feel authentic?*",
+          "INFP tends toward a quieter kind of fidelity. Fi continually evaluates experience against an internal sense of value: Is this true for me? Does this violate something I believe? Does this feel authentic?",
           "New people and new experiences may therefore be approached cautiously. Reserve does not necessarily mean rejection. The person may simply be waiting to discover how the experience sits with their inner values.",
           "This is why kindness itself is not a reliable way to distinguish the two. An INFJ may be highly attuned to the emotional climate through Fe, while an INFP may be deeply compassionate through Fi. They can look similar from the outside.",
           "The better question is:",
-          "**Is the first movement toward a perception of what is happening and where it is going, or toward an inner judgment about what is true and valuable?**"
+          "Is the first movement toward a perception of what is happening and where it is going, or toward an inner judgment about what is true and valuable?"
         ]
       },
       {
         "heading": "What can be thought, and what cannot",
         "paragraphs": [
-          "INFJ's **Ti** occupies the Eternal Child position. This gives the INFJ an ability to become absorbed in analysis for its own sake. An idea can be followed simply because it is interesting, even when the conclusion is uncomfortable.",
+          "INFJ's Ti occupies the Eternal Child position. This gives the INFJ an ability to become absorbed in analysis for its own sake. An idea can be followed simply because it is interesting, even when the conclusion is uncomfortable.",
           "This can produce a willingness to question moral, psychological, or philosophical assumptions that initially seemed obvious. A carefully constructed system of beliefs can suddenly be taken apart because one distinction has exposed a contradiction.",
           "That is both a strength and a potential source of disruption. The INFJ's Fe can make them appear warm, understanding, and morally oriented, while the Ti underneath may be quietly asking whether the entire framework actually makes sense.",
-          "INFP's **Ne**, by contrast, serves Fi. Possibilities are explored in relation to the inner value system. Ne can generate an enormous number of interpretations and alternatives, but those possibilities are ultimately being brought back to the question of meaning and personal truth.",
+          "INFP's Ne, by contrast, serves Fi. Possibilities are explored in relation to the inner value system. Ne can generate an enormous number of interpretations and alternatives, but those possibilities are ultimately being brought back to the question of meaning and personal truth.",
           "This is why an INFP may enjoy exploring possibilities without wanting to dismantle its deepest values simply for the pleasure of analysis. Possibility is useful when it reveals another way for something meaningful to exist.",
           "Neither approach is more intelligent.",
-          "The difference is in **what the exploration is serving**.",
-          "INFJ's Ti can ask: *Is this actually true? Does the whole structure hold together?*",
-          "INFP's Fi can ask: *Is this actually meaningful? Is this faithful to what matters?*",
+          "The difference is in what the exploration is serving.",
+          "INFJ's Ti can ask: Is this actually true? Does the whole structure hold together?",
+          "INFP's Fi can ask: Is this actually meaningful? Is this faithful to what matters?",
           "Each can therefore misunderstand the other. The INFJ may see the INFP as unwilling to question its deepest assumptions. The INFP may see the INFJ as willing to sacrifice meaning for the sake of intellectual consistency."
         ]
       },
       {
-        "heading": "The act, and the visitation",
+        "heading": "",
         "paragraphs": [
           "The INFJ often carries an inner picture of something that should eventually exist in the shared world: a work, a truth, a relationship, a way of living, or some larger realization that needs to become tangible.",
-          "But **Se**, as the inferior function, can make direct engagement with the immediate world strangely difficult. The vision may be vivid while the practical execution feels clumsy, distracting, or disappointingly ordinary.",
+          "But Se, as the inferior function, can make direct engagement with the immediate world strangely difficult. The vision may be vivid while the practical execution feels clumsy, distracting, or disappointingly ordinary.",
           "Fe often helps bridge that gap. It brings the inner vision into relationship with other people and gives it a social form. But the INFJ can still feel that the concrete world has not quite caught up with what they perceive internally.",
           "The INFP's movement is different.",
-          "Fi first establishes what matters. Ne then looks outward for possibilities through which that inner value might be expressed. Rather than imposing a single trajectory, it can wait for an unexpected opening: *What else could this become? Where is the possibility I have not considered yet?*",
-          "This can give the INFP an almost **visitation-like** relationship with possibility. Inspiration may arrive through a person, an idea, an artwork, a place, or an unexpected connection.",
-          "The inferior **Te** creates the opposite problem. When external demands become unavoidable, the INFP may suddenly feel pressured to organize, quantify, decide, produce, or prove. Te can appear as a last-minute tyrant: *Just make a decision. Finish it. Make it measurable.*",
+          "Fi first establishes what matters. Ne then looks outward for possibilities through which that inner value might be expressed. Rather than imposing a single trajectory, it can wait for an unexpected opening: What else could this become? Where is the possibility I have not considered yet?",
+          "This can give the INFP an almost visitation-like relationship with possibility. Inspiration may arrive through a person, an idea, an artwork, a place, or an unexpected connection.",
+          "The inferior Te creates the opposite problem. When external demands become unavoidable, the INFP may suddenly feel pressured to organize, quantify, decide, produce, or prove. Te can appear as a last-minute tyrant: Just make a decision. Finish it. Make it measurable.",
           "But once a workable external structure is discovered, the INFP can become surprisingly steady. The outer structure is valuable because it protects something internal.",
           "For the INFP, the question is often:",
-          "**How can the outer world be arranged so that the inner life can remain intact?**",
+          "How can the outer world be arranged so that the inner life can remain intact?",
           "For the INFJ, the question is more often:",
-          "**How can the inner picture become real in the outer world?**",
+          "How can the inner picture become real in the outer world?",
           "That difference is subtle, but fundamental."
         ]
       },
       {
-        "heading": "Stress state",
+        "heading": "Stress State",
         "paragraphs": [
           "Under stress, either type can temporarily resemble another type.",
-          "When you are pushed past your limit, the **inferior** (4th) function can hijack behaviour, so you act like the reverse of your ordinary self. Deeper frustration can pull the 5th and 6th shadow functions, which belong to a different type’s main stack.",
-          ":::split INFP | INFJ\nMild stress · Can look like a cynical INFJ or ENFJ: over-reading social cues with Fe, or predicting doom with Ni.\nGrip · Looks like an unhealthy ESTJ: rigid, controlling, obsessed with rules and tasks via Te.\n---\nMild stress · Can look like a scattered INFP or ENFP: overwhelmed by chaotic possibilities via Ne, or harsh self-judgment via Fi.\nGrip · Looks like an impulsive ESTP: fixated on physical discomforts, sensory overload, or binge habits via Se.",
-          "An INFJ can retreat into **Ti**, becoming unusually analytical, detached, or preoccupied with solving a problem intellectually. An INFP can fall into **Te**, becoming unusually rigid, controlling, efficiency-focused, or concerned with measurable results.",
+          "Inferior function \"grip\": When pushed past your limit, your 4th (weakest) conscious function hijacks your behavior, making you act like the reverse of your normal self.",
+          "Shadow triggers: Deep frustration or defensiveness pulls out your 5th and 6th shadow functions, which belong to a totally different type's main stack.",
+          "How Both Types Shift Under Stress",
+          ":::split INFP | INFJ\nMild / moderate stress · Looks like a cynical INFJ or ENFJ (over-analyzing social cues with Fe or predicting doom with Ni).\nExtreme stress (grip) · Looks like an unhealthy ESTJ (rigid, controlling, obsessed with rules and tasks via Te).\n---\nMild / moderate stress · Looks like a scattered INFP or ENFP (overwhelmed by chaotic possibilities via Ne or harsh self-judgment via Fi).\nExtreme stress (grip) · Looks like an impulsive ESTP (fixated on physical discomforts, sensory overload, or binge habits via Se).",
+          "An INFJ can retreat into Ti, becoming unusually analytical, detached, or preoccupied with solving a problem intellectually. An INFP can fall into Te, becoming unusually rigid, controlling, efficiency-focused, or concerned with measurable results.",
           "These states do not mean the person's type has changed. They are expressions of less-developed functions under pressure.",
           "This is also why a four-letter test taken during a difficult period can produce confusing results. Someone who normally leads with Ni may answer questions in a way that makes them look like an analytical type. Someone who normally leads with Fi may answer in a way that makes them look highly structured or decisive.",
-          "Look at your baseline, not your worst days. Trying to find your type when you are burned out or anxious almost always leads to mistyping, because stress flips your natural preferences."
-        ]
-      },
-      {
-        "heading": "Take the items next",
-        "paragraphs": [
-          "So if you have repeatedly come out as both **INFJ and INFP**, don't begin with questions like:",
-          "*Am I organised or messy?*",
-          "*Do I like plans or spontaneity?*",
-          "*Am I decisive or flexible?*",
+          "So if you have repeatedly come out as both INFJ and INFP, don't begin with questions like:",
+          "Am I organised or messy?",
+          "Do I like plans or spontaneity?",
+          "Am I decisive or flexible?",
           "Those behaviours can be produced by many different things.",
-          "Instead, look at the **first mental movement**.",
-          "Does your mind naturally begin by forming an inner picture of **where something is going and what it means**?",
-          "That points toward **introverted intuition (Ni)** and INFJ.",
-          "Or does it naturally begin by determining **what is true, valuable, authentic, or right for you**?",
-          "That points toward **introverted feeling (Fi)** and INFP.",
+          "Instead, look at the first mental movement.",
+          "Does your mind naturally begin by forming an inner picture of where something is going and what it means?",
+          "That points toward introverted intuition (Ni) and INFJ.",
+          "Or does it naturally begin by determining what is true, valuable, authentic, or right for you?",
+          "That points toward introverted feeling (Fi) and INFP.",
           "The difference is not between a person who plans and a person who does not.",
-          "It is between **a mind that first perceives a pattern** and **a mind that first evaluates according to an inner value**.",
-          "Take the items next. Rather than asking you to choose a four-letter label, they will ask you to recognise which of these underlying movements is more consistently your own."
+          "It is between a mind that first perceives a pattern and a mind that first evaluates according to an inner value.",
+          "Take the items next. Rather than asking you to choose a four-letter label, they will ask you to recognise which of these underlying movements is more consistently your own.",
+          "Look at your baseline, not your worst days: Trying to find your type when you are burned out or anxious almost always leads to mistyping because stress flips your natural preferences upside down."
         ]
       }
     ]
